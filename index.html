@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akramning Shaxsiy Sahifasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1 class="main-heading">Mening HTML veb sahifam</h1>
+        <p class="main-paragraph">Bu sahifa HTML va CSS orqali yaratilgan</p>
+        <nav class="main-navbar">
+            <a href="#about">Men haqimda</a>
+            <a href="#skills">Ko'nikmalarim</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+     </header>
+
+     <main class="main__sections">
+        <section id="about" class="main-section">
+            <h2 class="main-headings">Men haqimda</h2>
+            <div class="card">
+                <p>Salom! Mening ismim <b>Akram</b>.</p>
+                <p>Men <i>Frontend dasturlashni</i> o'rganyapman.</p> 
+            </div>
+            <img class="main-img" src="my_photo.jpg" alt="profile_rasmim">
+        </section>
+
+        <section id="skills" class="main-section">
+            <h2 class="main-headings">Biladigan texnologiyalarim</h2>
+            <div class="card">
+                <b>Tartibsiz ro'yxat:</b>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+                <b>Tartibli ro'yxat:</b>
+                <ol>
+                    <li>HTML asoslari</li>
+                    <li>CSS dizayn</li>
+                    <li>JavaScript mantiq</li>
+                </ol>
+            </div>
+         </section>
+
+         <section class="main-section">
+            <h2 class="main-headings">Dars jadvali</h2>
+            <table class="main-table">
+                <thead>
+                    <tr>
+                        <th>Kun</th>
+                        <th>Mavzu</th>
+                        <th>Soat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Shanba</td>
+                        <td>CSS Gradient</td>
+                        <td>2 soat</td>
+                    </tr>
+                </tbody>
+            </table>
+          </section>
+
+          <section id="contact" class="main-section">
+            <h2 class="main-headings">Aloqa</h2>
+            <div class="contact-container">
+                <form class="main-form">
+                    <label for="firstname">Ismingiz</label><br>
+                    <input type="text" id="firstname" placeholder="Ismingizni kiriting" name="firstname" required><br><br>
+
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" placeholder="Emailingizni kiriting" name="email" required><br><br>
+
+                    <label for="message">Xabar</label><br>
+                    <textarea id="message" rows="10" cols="30"></textarea><br><br>
+                    
+                    <div class="gender-selection">
+                        <label>Jinsingiz:</label><br><br>
+                        <input type="radio" name="gender" id="male" value="male">
+                        <label for="male">Erkak</label>
+                        
+                        <input type="radio" name="gender" id="female" value="female">
+                        <label for="female">Ayol</label>
+                    </div><br>
+
+                    <button class="main-btn" type="submit">Yuborish</button>
+                </form>
+            </div>
+           </section>
+
+           <section class="main-section">
+                <h2 class="main-headings">Video & Audio</h2>
+                <div class="media-content">
+                    <video controls width="320">
+                        <source src="video.mp4" type="video/mp4">
+                        Brauzeringiz videoni qo'llab-quvvatlamaydi.
+                    </video><br><br>
+                    
+                    <audio controls>
+                        <source src="audio.mp3" type="audio/mpeg">
+                        Brauzeringiz audioni qo'llab-quvvatlamaydi.
+                    </audio>
+                </div>
+            </section>
+      </main>
+
+      <footer class="main-footer">
+        <p>2026 HTML & CSS shaxsiy sahifam</p>
+        <p>
+            <a href="https://youtube.com">YouTube</a> 
+            <a href="https://google.com">Google</a>
+        </p>
+       </footer>
+</body>
+</html>
